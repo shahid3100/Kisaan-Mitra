@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kisaan Mitra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-sun-cloud" viewBox="0 0 24 24"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+<symbol id="i-rupee" viewBox="0 0 24 24"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.667 0 6.667-10 0-10"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 4 7h16z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+<symbol id="i-tractor" viewBox="0 0 24 24"><circle cx="6.5" cy="17" r="3.5"/><circle cx="18" cy="18" r="2.5"/><path d="M3 13V6h7l2 5h5l2 5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+<symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#2E7D32" stroke="none"/><path d="m8 12 3 3 5-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h8"/></symbol>
+<symbol id="i-task" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+<symbol id="i-lock"viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-camera"viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+</defs>
+</svg>
+
+<div class="phone">
+
+<!-- ============ LOGIN (first screen) ============ -->
+<section class="screen" id="login" data-screen>
+  <main class="content login">
+    <div class="login-logo">
+      <span class="badge dark round xl"><svg class="ic" width="36" height="36"><use href="#i-sprout"/></svg></span>
+      <h1>KISAAN MITRA</h1>
+      <p>Welcome, farmer. Login to continue.</p>
+    </div>
+    <form id="login-form" class="form" autocomplete="off">
+      <label>
+        <span>Mobile number</span>
+        <div class="field"><svg class="ic" width="20" height="20"><use href="#i-phone"/></svg><input type="tel" inputmode="numeric" placeholder="Enter 10-digit number"></div>
+      </label>
+      <label>
+        <span>Password</span>
+        <div class="field"><svg class="ic" width="20" height="20"><use href="#i-lock"/></svg><input type="password" placeholder="Enter password"></div>
+      </label>
+      <button type="button" class="link-btn right">Forgot password?</button>
+      <button type="submit" class="btn big">Login</button>
+      <p class="register">New to Kisaan Mitra? <button type="button" class="link-btn inline">Register</button></p>
+    </form>
+  </main>
+</section>
+
+<!-- ============ HOME ============ -->
+<section class="screen" id="home" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="ic" width="28" height="28"><use href="#i-sprout"/></svg>
+      <span>KISAAN MITRA</span>
+    </div>
+    <button class="icon-btn" aria-label="Notifications"><svg class="ic" width="24" height="24"><use href="#i-bell"/></svg></button>
+  </header>
+  <main class="content">
+    <div class="search">
+      <svg class="ic" width="20" height="20"><use href="#i-search"/></svg>
+      <input type="text" aria-label="Search for crops or schemes" placeholder="Search for crops, schemes…">
+    </div>
+    <div class="grid">
+      <a class="card" href="#weather">
+        <span class="badge"><svg class="ic" width="24" height="24"><use href="#i-sun-cloud"/></svg></span>
+        <span class="card-text"><span class="card-title">Weather Forecast <svg class="ic chev" width="18" height="18"><use href="#i-chev"/></svg></span><span class="card-sub">Get latest weather updates</span></span>
+      </a>
+      <a class="card" href="#crop-doctor">
+        <span class="badge"><svg class="ic" width="24" height="24"><use href="#i-leaf"/></svg></span>
+        <span class="card-text"><span class="card-title">Crop Doctor <svg class="ic chev" width="18" height="18"><use href="#i-chev"/></svg></span><span class="card-sub">Detect diseases &amp; pests</span></span>
+      </a>
+      <a class="card" href="#market">
+        <span class="badge"><svg class="ic" width="24" height="24"><use href="#i-rupee"/></svg></span>
+        <span class="card-text"><span class="card-title">Market Prices <svg class="ic chev" width="18" height="18"><use href="#i-chev"/></svg></span><span class="card-sub">Check current crop price</span></span>
+      </a>
+      <a class="card" href="#irrigation">
+        <span class="badge"><svg class="ic" width="24" height="24"><use href="#i-drop"/></svg></span>
+        <span class="card-text"><span class="card-title">Irrigation Guide <svg class="ic chev" width="18" height="18"><use href="#i-chev"/></svg></span><span class="card-sub">Water saving tips &amp; methods</span></span>
+      </a>
+      <a class="card" href="#schemes">
+        <span class="badge"><svg class="ic" width="24" height="24"><use href="#i-bank"/></svg></span>
+        <span class="card-text"><span class="card-title">Government Schemes <svg class="ic chev" width="18" height="18"><use href="#i-chev"/></svg></span><span class="card-sub">Benefits &amp; eligibility</span></span>
+      </a>
+      <a class="card" href="#help">
+        <span class="badge"><svg class="ic" width="24" height="24"><use href="#i-phone"/></svg></span>
+        <span class="card-text"><span class="card-title">Get Help <svg class="ic chev" width="18" height="18"><use href="#i-chev"/></svg></span><span class="card-sub">Contact us</span></span>
+      </a>
+    </div>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home" class="active"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+
+<!-- ============ WEATHER ============ -->
+<section class="screen" id="weather" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">Agriweather</span>
+    </div>
+    <div class="row">
+      <button class="icon-btn" aria-label="Notifications"><svg class="ic" width="24" height="24"><use href="#i-bell"/></svg></button>
+      <a href="#profile" class="icon-btn" aria-label="Profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg></a>
+    </div>
+  </header>
+  <div class="locbar">
+    <span class="loc"><svg class="ic green" width="18" height="18"><use href="#i-pin"/></svg> Solapur, Maharashtra</span>
+    <button class="link-btn">Change</button>
+  </div>
+  <main class="content">
+    <section class="now">
+      <div class="now-top">
+        <div><div class="temp">32°C</div><div class="cond">Partly Cloudy</div></div>
+        <svg class="ic" width="64" height="64" style="stroke-width:1.5"><use href="#i-sun-cloud"/></svg>
+      </div>
+      <div class="stats">
+        <span><small>Humidity</small><b>65%</b></span>
+        <span class="wide"><small>Wind</small><b>12 km/h NW</b></span>
+        <span><small>Rain</small><b>0%</b></span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <span class="badge sm"><svg class="ic" width="22" height="22"><use href="#i-leaf"/></svg></span>
+      <div><h2>Crop Health Advisory</h2><p>Ideal conditions for sowing Jowar. Keep watch for soil moisture levels.</p></div>
+    </section>
+
+    <section>
+      <h2 class="h2">5-Day Forecast</h2>
+      <div class="days">
+        <div><b>THU</b><svg class="ic green" width="22" height="22"><use href="#i-cloud"/></svg><span>29°/24°</span></div>
+        <div><b>FRI</b><svg class="ic green" width="22" height="22"><use href="#i-cloud"/></svg><span>33°/25°</span></div>
+        <div><b>SAT</b><svg class="ic green" width="22" height="22"><use href="#i-cloud"/></svg><span>31°/24°</span></div>
+        <div><b>SUN</b><svg class="ic green" width="22" height="22"><use href="#i-cloud"/></svg><span>30°/24°</span></div>
+        <div><b>MON</b><svg class="ic green" width="22" height="22"><use href="#i-cloud"/></svg><span>32°/25°</span></div>
+      </div>
+    </section>
+
+    <section class="panel alert">
+      <span class="badge sm"><svg class="ic" width="22" height="22"><use href="#i-warn"/></svg></span>
+      <div><h2>Farmer Alerts</h2><p>Light rain expected on Friday. Postpone fertilizer spraying.</p></div>
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+
+<!-- ============ SCHEMES ============ -->
+<section class="screen" id="schemes" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">Government Schemes</span>
+    </div>
+    <button class="icon-btn" aria-label="Search schemes"><svg class="ic" width="22" height="22"><use href="#i-search"/></svg></button>
+  </header>
+  <main class="content">
+    <section class="banner">
+      <span class="badge dark"><svg class="ic" width="26" height="26"><use href="#i-bank"/></svg></span>
+      <div><b>Government Schemes</b><small>Support for a better tomorrow</small></div>
+    </section>
+    <div class="chips" role="group" aria-label="Filter schemes">
+      <button class="chip active" data-filter="all">All Schemes</button>
+      <button class="chip" data-filter="loan">Crop loan</button>
+      <button class="chip" data-filter="insurance">Insurance</button>
+      <button class="chip" data-filter="subsidy">Subsidy</button>
+    </div>
+    <div class="list">
+      <a class="item" href="#pm-kisan" data-tags="all subsidy"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-rupee"/></svg></span><span class="item-text"><b>PM KISAN</b><small>Direct income support to small and marginal farmers</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></a>
+      <button class="item" data-tags="all insurance"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-shield"/></svg></span><span class="item-text"><b>Pradhan Mantri Fasal Bima Yojana</b><small>Crop insurance for loss due to natural calamities</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+      <button class="item" data-tags="all subsidy"><span class="badge round"><svg class="ic" width="24" height="24"><use href="#i-tractor"/></svg></span><span class="item-text"><b>Subsidy on Agricultural Machinery</b><small>Financial support for buying farming equipment</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+      <button class="item" data-tags="all loan"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-card"/></svg></span><span class="item-text"><b>Kisan Credit Card (KCC)</b><small>Easy and affordable credit for farming needs</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+      <button class="item" data-tags="all"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-sprout"/></svg></span><span class="item-text"><b>Soil Health Card Scheme</b><small>Get your soil tested for better crop yield</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+    </div>
+  </main>
+</section>
+
+<!-- ============ PM-KISAN DETAIL ============ -->
+<section class="screen" id="pm-kisan" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#schemes" class="icon-btn" aria-label="Back to Government Schemes"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">PM-KISAN</span>
+    </div>
+    <button class="icon-btn" aria-label="Notifications"><svg class="ic" width="24" height="24"><use href="#i-bell"/></svg></button>
+  </header>
+  <main class="content tight">
+    <section class="pm-banner">
+      <svg class="pm-art" width="170" height="110" viewBox="0 0 170 110" fill="none" aria-hidden="true">
+        <path d="M0 110 Q40 70 90 82 T170 60 V110 Z" fill="#CFE6CB"/>
+        <path d="M30 110 Q70 84 120 92 T170 80 V110 Z" fill="#B5D8B0"/>
+        <g stroke="#2E7D32" stroke-width="3" stroke-linecap="round"><path d="M118 76 V52"/><path d="M118 62 C108 60 104 52 104 46 C112 48 118 54 118 62Z" fill="#2E7D32"/><path d="M118 56 C128 54 132 46 132 40 C124 42 118 48 118 56Z" fill="#2E7D32"/></g>
+      </svg>
+      <h1>PM-KISAN<br>Samman Nidhi Yojana</h1>
+      <span class="pm-tag">Direct Benefit Support to Farmers</span>
+    </section>
+
+    <div class="chips" id="pm-tabs" role="tablist" aria-label="Scheme details">
+      <button class="chip tab active" role="tab" data-tab="overview">Overview</button>
+      <button class="chip tab" role="tab" data-tab="benefits">Benefits</button>
+      <button class="chip tab" role="tab" data-tab="eligibility">Eligibility</button>
+      <button class="chip tab" role="tab" data-tab="documents">Documents</button>
+    </div>
+
+    <section class="info plain" data-sec="about">
+      <span class="info-i">i</span>
+      <div><h2>About the Scheme</h2><p>PM-KISAN is a Central Sector Scheme of the Government of India that gives income support to farmer families, paid directly to their bank accounts.</p></div>
+    </section>
+
+    <section class="info tint" data-sec="benefits">
+      <span class="info-badge"><svg class="ic" width="20" height="20"><use href="#i-gift"/></svg></span>
+      <div><h2>Benefits</h2>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>₹6,000 per year, paid in 3 installments of ₹2,000 each.</span></p>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Transferred directly to the farmer's bank account.</span></p>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Helps with seeds, fertilizer and other farming costs.</span></p>
+      </div>
+    </section>
+
+    <section class="info plain" data-sec="eligibility">
+      <span class="info-badge"><svg class="ic" width="20" height="20"><use href="#i-people"/></svg></span>
+      <div><h2>Eligibility</h2>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Farmer families who own cultivable land.</span></p>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Valid land records are required.</span></p>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Some groups are excluded. Check the official portal.</span></p>
+      </div>
+    </section>
+
+    <section class="info tint" data-sec="documents">
+      <span class="info-badge"><svg class="ic" width="20" height="20"><use href="#i-doc"/></svg></span>
+      <div><h2>Required Documents</h2>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Aadhaar card</span></p>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Land records (Khasra / Khatauni)</span></p>
+        <p class="tick"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Bank account details</span></p>
+      </div>
+    </section>
+
+    <section class="info plain" data-sec="process">
+      <span class="info-badge"><svg class="ic" width="20" height="20"><use href="#i-task"/></svg></span>
+      <div><h2>Application Process</h2>
+        <p class="tick"><span class="num">1</span><span>Visit the official PM-KISAN portal or your nearest Common Service Centre (CSC).</span></p>
+        <p class="tick"><span class="num">2</span><span>Fill in the application form with the required details.</span></p>
+        <p class="tick"><span class="num">3</span><span>Submit the form and complete the eKYC process.</span></p>
+      </div>
+    </section>
+  </main>
+
+  <div class="pm-actions">
+    <div class="btn-row">
+      <a class="btn big linkbtn" href="https://pmkisan.gov.in" target="_blank" rel="noopener">Apply Now</a>
+      <a class="btn big linkbtn outline" href="https://pmkisan.gov.in" target="_blank" rel="noopener">Know More</a>
+    </div>
+    <div class="helpstrip">
+      <span><b>Need help?</b> Call 155261 or visit your nearest CSC centre.</span>
+      <a href="#help">Chat with Expert</a>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home" class="active"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+
+<!-- ============ HELP ============ -->
+<section class="screen" id="help" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">Help and Support</span>
+    </div>
+  </header>
+  <main class="content">
+    <section class="banner big">
+      <span class="badge dark round xl"><svg class="ic" width="34" height="34" style="stroke-width:1.6"><use href="#i-headset"/></svg></span>
+      <div><b class="lg">We are here to help you!</b><small>Choose how you want to reach us</small></div>
+    </section>
+    <div class="list">
+      <button class="item tall"><span class="badge round lgb"><svg class="ic" width="24" height="24"><use href="#i-phone"/></svg></span><span class="item-text"><b>Call us</b><small>Talk to our support team</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+      <button class="item tall"><span class="badge round lgb"><svg class="ic" width="24" height="24"><use href="#i-chat"/></svg></span><span class="item-text"><b>WhatsApp</b><small>Chat with us</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+      <button class="item tall"><span class="badge round lgb"><svg class="ic" width="24" height="24"><use href="#i-mail"/></svg></span><span class="item-text"><b>Email us</b><small>Send us your query</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+      <button class="item tall"><span class="badge round lgb"><svg class="ic" width="24" height="24"><use href="#i-pin"/></svg></span><span class="item-text"><b>Visit Nearest Centre</b><small>Find a centre near you</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+    </div>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help" class="active"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+
+<!-- ============ PROFILE ============ -->
+<section class="screen" id="profile" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title caps">PROFILE</span>
+    </div>
+  </header>
+  <main class="content">
+    <section class="who">
+      <span class="avatar"><svg class="ic" width="40" height="40" style="stroke-width:1.6"><use href="#i-user"/></svg></span>
+      <span class="name">Farmer</span>
+    </section>
+    <section class="details">
+      <div><span>Farmer name</span><b>Farmer</b></div>
+      <div><span>Location</span><b>Solapur, Maharashtra</b></div>
+      <div><span>Profile photo</span><button class="link-btn">Change</button></div>
+    </section>
+    <div class="menu">
+      <button class="pill"><svg class="ic green" width="22" height="22"><use href="#i-bell"/></svg><span>Notification</span><svg class="ic grey" width="18" height="18"><use href="#i-chev"/></svg></button>
+      <button class="pill"><svg class="ic green" width="22" height="22"><use href="#i-gear"/></svg><span>Setting</span><svg class="ic grey" width="18" height="18"><use href="#i-chev"/></svg></button>
+      <a class="pill" href="#help"><svg class="ic green" width="22" height="22"><use href="#i-headset"/></svg><span>Help &amp; Support</span><svg class="ic grey" width="18" height="18"><use href="#i-chev"/></svg></a>
+      <a class="pill danger" href="#login"><svg class="ic" width="22" height="22"><use href="#i-logout"/></svg><span>Logout</span></a>
+    </div>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile" class="active"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+
+<!-- ============ EXTRA SCREENS (Crop Doctor, Market Prices, Irrigation Guide) ============ -->
+<section class="screen" id="crop-doctor" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">Crop Doctor</span>
+    </div>
+    <button class="icon-btn" aria-label="Notifications"><svg class="ic" width="24" height="24"><use href="#i-bell"/></svg></button>
+  </header>
+  <main class="content">
+    <section class="scan">
+      <span class="badge dark round xl" style="width:56px;height:56px"><svg class="ic" width="28" height="28"><use href="#i-camera"/></svg></span>
+      <div><b>Scan your crop leaf</b><small>Take a clear photo of the affected leaf to find the problem</small></div>
+      <div class="btn-row">
+        <button class="btn">Take Photo</button>
+        <button class="btn outline">Upload</button>
+      </div>
+    </section>
+    <section>
+      <h2 class="h2">Select your crop</h2>
+      <div class="chips" id="crop-chips" role="group" aria-label="Select crop">
+        <button class="chip active" data-crop="jowar">Jowar</button>
+        <button class="chip" data-crop="cotton">Cotton</button>
+        <button class="chip" data-crop="sugarcane">Sugarcane</button>
+      </div>
+    </section>
+    <section>
+      <h2 class="h2">Common problems in <span id="crop-name">Jowar</span></h2>
+      <div class="list" id="problems"></div>
+      <p class="note">Sample advice for this prototype. Ask your local agriculture officer before spraying.</p>
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home" class="active"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+<section class="screen" id="market" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">Market Prices</span>
+    </div>
+    <button class="icon-btn" aria-label="Search crops"><svg class="ic" width="22" height="22"><use href="#i-search"/></svg></button>
+  </header>
+  <div class="locbar">
+    <span class="loc"><svg class="ic green" width="18" height="18"><use href="#i-pin"/></svg> Solapur Market (Mandi)</span>
+    <button class="link-btn">Change</button>
+  </div>
+  <main class="content">
+    <section class="toprice">
+      <div class="toprice-head"><span>Jowar · today</span><span class="pillbadge">▲ 2.1% vs yesterday</span></div>
+      <div class="toprice-body">
+        <div><div class="big">₹3,150</div><small>per quintal</small></div>
+        <svg width="150" height="48" viewBox="0 0 150 48" fill="none" role="img" aria-label="Price trend rising over the last week"><polyline points="2,40 28,34 56,37 86,24 116,18 148,6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+    <div class="chips" id="market-chips" role="group" aria-label="Filter crops">
+      <button class="chip active" data-cat="all">All</button>
+      <button class="chip" data-cat="cereal">Cereals</button>
+      <button class="chip" data-cat="pulse">Pulses</button>
+      <button class="chip" data-cat="cash">Cash crops</button>
+      <button class="chip" data-cat="veg">Vegetables</button>
+    </div>
+    <div class="list" id="prices"></div>
+    <p class="note">Sample prices in ₹ per quintal, for this prototype only.</p>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home" class="active"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+<section class="screen" id="irrigation" data-screen>
+  <header class="topbar">
+    <div class="brand">
+      <a href="#home" class="icon-btn" aria-label="Back to Home"><svg class="ic" width="24" height="24"><use href="#i-back"/></svg></a>
+      <span class="title">Irrigation Guide</span>
+    </div>
+    <button class="icon-btn" aria-label="Notifications"><svg class="ic" width="24" height="24"><use href="#i-bell"/></svg></button>
+  </header>
+  <main class="content">
+    <section class="panel alert">
+      <span class="badge sm"><svg class="ic" width="22" height="22"><use href="#i-sun-cloud"/></svg></span>
+      <div><h2>Today's tip</h2><p>Light rain is expected on Friday. Skip the evening watering on Thursday and check soil moisture first.</p></div>
+    </section>
+    <section>
+      <h2 class="h2">Water saving methods</h2>
+      <div class="list" id="methods">
+        <article class="acc open">
+          <button class="acc-head" aria-expanded="true"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-drop"/></svg></span><span class="item-text"><b>Drip irrigation</b><small>Can save 30 to 50% water</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+          <div class="acc-body"><p><b>Best for:</b> Cotton, sugarcane, vegetables and orchards.</p><p><b>Tip:</b> Check emitters every week for blockage and flush the lines.</p></div>
+        </article>
+        <article class="acc">
+          <button class="acc-head" aria-expanded="false"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-drop"/></svg></span><span class="item-text"><b>Sprinkler irrigation</b><small>Good for even watering</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+          <div class="acc-body"><p><b>Best for:</b> Jowar, pulses, wheat and groundnut.</p><p><b>Tip:</b> Water in the early morning to reduce evaporation and wind drift.</p></div>
+        </article>
+        <article class="acc">
+          <button class="acc-head" aria-expanded="false"><span class="badge round"><svg class="ic" width="22" height="22"><use href="#i-drop"/></svg></span><span class="item-text"><b>Mulching</b><small>Keeps soil moist for longer</small></span><svg class="ic chev" width="20" height="20"><use href="#i-chev"/></svg></button>
+          <div class="acc-body"><p><b>Best for:</b> Almost all crops, especially vegetables.</p><p><b>Tip:</b> Spread a 5 to 7 cm layer of straw or crop residue around plants.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="panel">
+      <span class="badge sm"><svg class="ic" width="22" height="22"><use href="#i-sprout"/></svg></span>
+      <div><h2>Check soil moisture</h2><p>Push a finger about 5 cm into the soil. If it feels dry, irrigate. If it feels damp, wait a day.</p></div>
+    </section>
+    <p class="note">General guidance for this prototype. Water needs vary by crop and soil.</p>
+  </main>
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="#home" class="active"><svg class="ic" width="24" height="24"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#help"><svg class="ic" width="24" height="24"><use href="#i-help"/></svg><span>Help</span></a>
+    <a href="#profile"><svg class="ic" width="24" height="24"><use href="#i-user"/></svg><span>Profile</span></a>
+  </nav>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
